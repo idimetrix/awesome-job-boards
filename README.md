@@ -58,6 +58,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [AI Jobs](https://ai-jobs.net/)
 - [AiJobsTracker](https://www.aijobstracker.com/) | live aggregator of 300+ AI-first companies's job boards, updated daily.
 - [AI Tech Suite](https://www.aitechsuite.com/jobs) | AI tools and jobs aggregator with over 20k tools and 5k jobs, updated daily.
+- [Tivrin](https://tivrin.com/) | AI-first global job platform indexing 600,000+ direct career-site opportunities across 33,000+ employers with 1-click autofill, stated-pay benchmarks, and a live public MCP server.
 
 ## Data
 
