@@ -189,6 +189,7 @@ This comprehensive collection features 700+ job boards across different categori
 
 ## Remote
 
+- [Green Jobs HQ](https://greenjobshq.com/jobs/remote) | 11,000+ climate, renewable-energy, and sustainability jobs worldwide from 640+ employers, updated daily (includes a free MCP server at `https://mcp.greenjobshq.com`).
 - [Real Work From Anywhere](https://www.realworkfromanywhere.com/) | 100% globally work from anywhere jobs
 - [Career Vault](https://careervault.io/)
 - [Remotebond](https://remotebond.com/)
