@@ -253,6 +253,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [JobRack](https://jobrack.eu/) | Eastern European job board for remote roles.
 - [Crossover](https://www.crossover.com/jobs) | High-level remote job board.
 - [Flexa Careers](https://flexa.careers/) | Remote work platform focusing on flexibility.
+- [VisaPath](https://visaspaths.com/visa-jobs/) - Free zero-login search across 8.77M+ direct-ATS remote and visa-sponsored jobs verified against 10-country official government sponsor registers.
 
 ## Freelancer
 
