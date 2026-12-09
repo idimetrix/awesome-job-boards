@@ -50,6 +50,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [wellfound](https://wellfound.com/jobs)
 - [Levels.fyi](https://levels.fyi/jobs)
 - [X jobs](https://twitter.com/jobs)
+- [CareerBoom](https://careerboom.ai/) | AI job search platform with intelligent job matching, ATS resume/cover letter tailoring, and application tracking.
 
 ## AI
 
