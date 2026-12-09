@@ -253,6 +253,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [JobRack](https://jobrack.eu/) | Eastern European job board for remote roles.
 - [Crossover](https://www.crossover.com/jobs) | High-level remote job board.
 - [Flexa Careers](https://flexa.careers/) | Remote work platform focusing on flexibility.
+- [Flyway](https://theflyway.work/) | Totally free board for remote, part-time, contract, and short-term climate, ESG, and social-impact jobs (visa-friendly & career-changer categories)
 
 ## Freelancer
 
