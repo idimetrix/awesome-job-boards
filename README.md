@@ -402,6 +402,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [Christian Tech Jobs](https://www.christiantechjobs.io/)
 - [GreenLever](https://greenlever.co/)
 - [FindRemoteLawJobs](https://findremotelawjobs.com) | Remote Legal Jobs
+- [ArtBlast](https://artblast.co/) | Daily email of curated jobs for game, animation and VFX artists. Company names and apply links are for members.
 
 ## Entry_Level
 
