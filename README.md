@@ -571,6 +571,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [WikiJob](https://www.wikijob.co.uk/uk/jobs/)
 - [DevITjobs UK](https://devitjobs.uk/)
 - [JobTEAM](https://www.jobvector.de/) | All-sector job board, used by agency recruiters.
+- [JobMatcher UK](https://jobmatcherlab.com/) | UK jobs from retail, logistics and hospitality employers on a map, filterable by town, with a take-home pay calculator.
 
 ### Germany
 
@@ -720,6 +721,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [lovejob](https://en.lovejob.lt/)
 - [Omnes Group](https://www.omnesgroup.com/search-jobs/) Europe
 - [Defence Jobs in Europe](https://www.defencejobs.org) | The main job board for European defence
+- [JobMatcher](https://jobmatcher.hu/) | Hungary. Jobs on a map, filterable by town and category, with a gross-to-net salary calculator.
 
 ### Turkey
 
