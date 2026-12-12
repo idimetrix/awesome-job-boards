@@ -50,6 +50,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [wellfound](https://wellfound.com/jobs)
 - [Levels.fyi](https://levels.fyi/jobs)
 - [X jobs](https://twitter.com/jobs)
+- [JobRoc](https://jobroc.com/) - Free search across over a million open jobs read from 30,000 employers' own career sites, on a world map, in 15 languages. No signup needed to search.
 
 ## AI
 
