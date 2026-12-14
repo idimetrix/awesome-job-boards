@@ -402,6 +402,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [Christian Tech Jobs](https://www.christiantechjobs.io/)
 - [GreenLever](https://greenlever.co/)
 - [FindRemoteLawJobs](https://findremotelawjobs.com) | Remote Legal Jobs
+- [HealthJob](https://healthjob.one) | 390+ HealthTech, BioTech, Clinical AI & Digital Health roles indexed daily directly from verified company ATS boards.
 
 ## Entry_Level
 
