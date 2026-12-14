@@ -460,6 +460,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [Nexxt](https://www.nexxt.com/)
 - [National Labor Exchange](https://usnlx.com/)
 - [juju](https://www.juju.com/)
+- [OpeningsFirst](https://openingsfirst.com/) - Jobs from 150,000+ employers' own career pages in the US and India, read twice a day
 
 ## Argentina
 
