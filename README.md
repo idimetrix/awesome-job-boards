@@ -415,6 +415,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [ErasmusIntern](https://erasmusintern.org/traineeships)
 - [CareerRookie](https://www.careerrookie.com/)
 - [AfterCollege](https://www.aftercollege.com/)
+- [Aupply Open Job Lists](https://aupply-extension.github.io/) - Daily verified direct-employer entry-level software jobs (US and India freshers) and 2026-2027 tech internships
 
 ## Startups
 
