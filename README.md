@@ -402,6 +402,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [Christian Tech Jobs](https://www.christiantechjobs.io/)
 - [GreenLever](https://greenlever.co/)
 - [FindRemoteLawJobs](https://findremotelawjobs.com) | Remote Legal Jobs
+- [BellAveGo](https://www.bellavego.com) | Finance and law jobs and internships, read daily from employers' own career sites
 
 ## Entry_Level
 
