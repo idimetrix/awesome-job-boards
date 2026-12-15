@@ -76,6 +76,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [Dataaxy](https://dataaxy.com/) | Top Data & AI Jobs in North America at your fingertips.
 - [Webscale Jobs](https://www.webscale.work) - Find a career working with MongoDB
 - [Bubble Jobs](https://www.bubble-jobs.co.uk/) | Job board focused on data roles.
+- [Wait, What Do You Do?](https://waitwhatdoyoudo.com/) | US data and AI jobs read from employers' own career pages, each with the day it was first seen and whether it was reposted. Free.
 
 ## Blockchain
 
@@ -372,7 +373,6 @@ This comprehensive collection features 700+ job boards across different categori
 - [CampaignJobs](https://www.campaignlive.co.uk/jobs/all/)
 - [GoodJobs](https://goodjobs.careers/) | Climate change, food insecurity
 - [Tech Jobs for Good](https://techjobsforgood.com/)
-- [Wait, What Do You Do?](https://waitwhatdoyoudo.com/)
 - [Getwork](https://getwork.com/)
 - [Lensa](https://lensa.com/)
 - [arbeitnow](https://www.arbeitnow.com)
