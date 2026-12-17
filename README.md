@@ -735,6 +735,7 @@ This comprehensive collection features 700+ job boards across different categori
 
 ### Asia
 
+- [Health Vietnam Jobs](https://healthvietnam.com/jobs) | Vietnam healthcare and medical job board paired with 16 free clinical calculators, 5 SKILL.md agent skills, and zero-auth Remote MCP.
 - [VietnamDevs](https://vietnamdevs.com)
 
 ### Kenya
