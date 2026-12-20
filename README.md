@@ -460,6 +460,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [Nexxt](https://www.nexxt.com/)
 - [National Labor Exchange](https://usnlx.com/)
 - [juju](https://www.juju.com/)
+- [Second Summit](https://secondsummit.ai/jobs/) | U.S. openings from employers' career pages, searchable by role and city, with pay ranges when the employer lists them.
 
 ## Argentina
 
