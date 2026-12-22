@@ -451,6 +451,7 @@ This comprehensive collection features 700+ job boards across different categori
 
 - [Talent.com](https://www.talent.com/) | Global job search engine.
 - [CareerBliss](https://www.careerbliss.com/) | Career community focused on workplace happiness.
+- [Jobwelo](https://jobwelo.com/) | International job board with verified vacancies in 28 countries, plus remote jobs worldwide.
 
 ### United_States
 
