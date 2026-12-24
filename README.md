@@ -58,7 +58,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [AI Jobs](https://ai-jobs.net/)
 - [AiJobsTracker](https://www.aijobstracker.com/) | live aggregator of 300+ AI-first companies's job boards, updated daily.
 - [AI Tech Suite](https://www.aitechsuite.com/jobs) | AI tools and jobs aggregator with over 20k tools and 5k jobs, updated daily.
-
+- [RemoteAIGig](https://remoteaigig.com) | Curated remote AI-evaluation and expert contract roles for doctors, lawyers, engineers and researchers, with verified hourly pay rates and hiring status. Free to browse.
 ## Data
 
 - [DataJobs.com](https://datajobs.com/)
