@@ -460,6 +460,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [Nexxt](https://www.nexxt.com/)
 - [National Labor Exchange](https://usnlx.com/)
 - [juju](https://www.juju.com/)
+- [BeeRoles](https://beeroles.com/) - 10,000+ tech jobs (engineering, data/AI, product, sales) at top US companies such as OpenAI, Stripe and GitLab, read daily from each company's own careers page, with salary ranges where published and a remote filter. Free to search, no login.
 
 ## Argentina
 
