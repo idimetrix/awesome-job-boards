@@ -735,6 +735,7 @@ This comprehensive collection features 700+ job boards across different categori
 
 ### Asia
 
+- [JobFeedX](https://www.jobfeedx.xyz/) | Verified Arabic and global jobs from official sources (Job board).
 - [VietnamDevs](https://vietnamdevs.com)
 
 ### Kenya
