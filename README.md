@@ -460,6 +460,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [Nexxt](https://www.nexxt.com/)
 - [National Labor Exchange](https://usnlx.com/)
 - [juju](https://www.juju.com/)
+- [EveryNurseJob](https://everynursejob.com/) | US nursing jobs (RN, LPN, NP, travel nursing) searchable by location, specialty, shift, and pay; free for nurses.
 
 ## Argentina
 
