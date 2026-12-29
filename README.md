@@ -720,6 +720,7 @@ This comprehensive collection features 700+ job boards across different categori
 - [lovejob](https://en.lovejob.lt/)
 - [Omnes Group](https://www.omnesgroup.com/search-jobs/) Europe
 - [Defence Jobs in Europe](https://www.defencejobs.org) | The main job board for European defence
+- [HireBrew](https://hirebrew.io/) | Digital jobs across Europe with location, work mode and salary filters, CV matching and application tracking.
 
 ### Turkey
 
