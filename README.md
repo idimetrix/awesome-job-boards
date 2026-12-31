@@ -53,6 +53,7 @@ This comprehensive collection features 700+ job boards across different categori
 
 ## AI
 
+- [AITraining.jobs](https://aitraining.jobs/) | Remote AI training, RLHF, coding-agent evaluation, and domain-expert jobs across 20+ platforms with advertised pay and an open JSON API.
 - [AI Jobs](https://www.moaijobs.com/) | Find a job at a cutting-edge AI company. Filter by title, location, company, etc.
 - [AI/ML Jobs](https://aimljobs.fyi) | Jobs at Top AI Companies and Startups, Updated Daily!
 - [AI Jobs](https://ai-jobs.net/)
